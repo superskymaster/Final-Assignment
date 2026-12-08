@@ -1,4 +1,5 @@
 # Final-Assignment
+# Playthrough: https://youtu.be/OV8GDVG4VcU
 ## 1. Who are your team members?
 # Cole Adams and Nicolas Salazar
 ## 2. Who did what?
