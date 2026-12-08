@@ -3,7 +3,7 @@
 # Cole Adams and Nicolas Salazar
 ## 2. Who did what?
 # Cole did EnemyFreeze
-# Nicolas and Cole did PlayerSprint
+# Nicolas did PlayerMovement
 ## 3. What are the modifications you made to the game?
 # Made it so that when an enemy is hit they freeze for few seconds. Also made its so that the player hits shift and moves faster
 ## 4. What's the biggest challenge you have so far?
